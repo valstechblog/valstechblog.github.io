@@ -1,2 +1,2 @@
 # valstechblog.github.io
-personal website
+valstech.blog
